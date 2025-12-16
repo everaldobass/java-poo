@@ -1,0 +1,28 @@
+package emcapsulamento;
+
+public class Aluno {
+
+    // Atributos
+    private double nota1;
+    private double nota2;
+
+    //Método média
+    private double media(){
+        return (nota1+nota2)/2;
+    }
+
+    // Método situação
+    private String situacao(){
+        return media() >= 7 ? "Aprovado" : "Reprovado";
+    }
+
+    // Método principal
+    public void principal(double n1, double n2){
+        nota1 = n1;
+        nota2 = n2;
+
+        System.out.println("Média: " + media());
+        System.out.println("Situacao: " + situacao());
+    }
+
+}
